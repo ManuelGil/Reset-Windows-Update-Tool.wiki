@@ -64,28 +64,28 @@ Cuando se ejecuta la herramienta Reset Windows Update, se detecta la versión o 
 Si el sistema operativo no es compatible con esta herramienta, mostrará un mensaje de error y la herramienta se cerrará.
 
 <a name="notes"></a>
-## Notes
+## Notas
 
-The Reset Windows Update Tool was developed primarily to Reset Windows Update
- Components. Over time, they have added new features to improve the user experience.
+La herramienta de restablecimiento de Windows Update fue desarrollado principalmente para restablecer los componentes
+ de Windows Update. Con el tiempo, se han añadido nuevas características para mejorar la experiencia del usuario.
 
-This document has been created to describe the process sequences for the correct
- use of Reset Windows Update Tool.
+Este documento ha sido creado para describir las secuencias de proceso para el uso correcto de la herramienta
+ de restablecimiento de Windows Update.
 
 <a name="reference"></a>
-## Reference
+## Referencia
 
-How do I reset Windows Update components?:
- [https://support.microsoft.com/en-us/kb/971058](https://support.microsoft.com/en-us/kb/971058).
+¿Cómo puedo restablecer los componentes de Windows Update?:
+ [https://support.microsoft.com/es-es/kb/971058](https://support.microsoft.com/es-es/kb/971058).
 
-Use the System File Checker tool to repair missing or corrupted system files:
- [https://support.microsoft.com/en-us/kb/929833](https://support.microsoft.com/en-us/kb/929833).
+Use la herramienta System File Checker tool (SFC) para reparar los archivos de sistema que faltan o estén dañados:
+ [https://support.microsoft.com/es-es/kb/929833](https://support.microsoft.com/es-es/kb/929833).
 
-Fix Windows Update errors by using the DISM or System Update Readiness tool:
- [https://support.microsoft.com/en-us/kb/947821](https://support.microsoft.com/en-us/kb/947821).
+Corregir errores de Windows Update con las herramientas DISM o System Update Readiness:
+ [https://support.microsoft.com/es-es/kb/947821](https://support.microsoft.com/es-es/kb/947821).
 
 <a name="license"></a>
-## License
+## Licencia
 
-Reset Windows Update Tool is licensed under the MS-PL License - see the
- [Microsoft Public License](https://opensource.org/licenses/MS-PL) for details.
+Reset Windows Update Tool está icenciado bajo la licencia de MS-PL - ver
+ [Microsoft Public License](https://opensource.org/licenses/MS-PL) para más detalles.
