@@ -31,7 +31,8 @@ This tool has been developed for use as a support of system repair options.
  image, scan all protected system files and replace any corrupted files, change
  invalid values in the Windows Registry, reset Winsock settings and more.
 
-> Contents<br />
+> ### Contents<br />
+> <br />
 > <a href="#features">Features</a><br />
 > <a href="#requirements">Requirements</a><br />
 > <a href="#notes">Notes</a><br />
