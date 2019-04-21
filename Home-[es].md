@@ -25,44 +25,43 @@
 	</a>
 </div>
 
-This tool has been developed for use as a support of system repair options.
- It is possible to reset the Windows Update Components. Also is able to delete
- temporary files, scan, detect and repair corruptions with the Windows System
- image, scan all protected system files and replace any corrupted files, change
- invalid values in the Windows Registry, reset Winsock settings and more.
+Esta herramienta ha sido desarrollada para uso como herramienta de soporte para las opciones de reparación del sistema.
+ Es posible restablecer los componentes de Windows Update. También es capaz de eliminar archivos temporales, escanear, 
+ detectar y reparar las corrupciones de la imagen de Windows, analizar todos los archivos protegidos del sistema y 
+ reemplazar los archivos dañados, cambiar los valores inválidos en el registro de Windows, restablecer la configuración de 
+ Winsock y más.
 
-> Contents<br />
-> <a href="#features">Features</a><br />
-> <a href="#requirements">Requirements</a><br />
-> <a href="#notes">Notes</a><br />
-> <a href="#reference">Reference</a><br />
-> <a href="#license">License</a><br />
+> Contenidos<br />
+> <a href="#features">Características</a><br />
+> <a href="#requirements">Requerimientos</a><br />
+> <a href="#notes">Notas</a><br />
+> <a href="#reference">Referencia</a><br />
+> <a href="#license">Licencia</a><br />
 
 <a name="features"></a>
-## Features
+## Características
 
-Reset Windows Update Tool is a complete troubleshooting tool that can be
- generated with Windows updates.
+Reset Windows Update Tool es una herramienta completa de solución de problemas que se puede
+ generar con las actualizaciones de Windows.
 
-This tool includes a large number of troubleshooting functions such as:
+Esta herramienta incluye un gran número de funciones de solución de problemas, tales como:
 
-1. Reset Windows Update components
-2. Delete temporary files
-3. Change invalid values in Windows Registry
-4. Scan all protected system file and replace the corrupted one’s (sfc /scannow)
-5. Scan, detect and repair corruptions in Windows system image
-6. Clean up superseded components
+ * Restablecer los componentes de Windows Update
+ * Eliminar archivos temporales
+ * Cambiar los valores inválidos en el registro de Windows
+ * Analizar todos los archivos protegidos del sistema y reemplazar los archivos dañados (SFC / scannow)
+ * Explorar, detectar y repara las corrupciones de la imagen del sistema de Windows
+ * Limpiar los componentes remplazados
 
 <a name="requirements"></a>
-## Requirements
+## Requerimientos
 
-This tool is compatible with Windows 7, Windows 8, Windows 8.1, Windows 10
+Esta herramienta es compatible con Windows 7, Windows 8, Windows 8.1, Windows 10.
 
-When you run Reset Windows Update Tool is detected the version or build of the
- operative system determined the name and family of the operative system.
+Cuando se ejecuta la herramienta Reset Windows Update, se detecta la versión o built del sistema operativo
+ determinando el nombre y la familia del sistema.
 
-If the operating system is not compatible with this tool, display an error
- message and the tool will be closed.
+Si el sistema operativo no es compatible con esta herramienta, mostrará un mensaje de error y la herramienta se cerrará.
 
 <a name="notes"></a>
 ## Notes
