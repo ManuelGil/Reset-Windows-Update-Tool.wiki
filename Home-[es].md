@@ -31,7 +31,8 @@ Esta herramienta ha sido desarrollada para uso como herramienta de soporte para 
  reemplazar los archivos dañados, cambiar los valores inválidos en el registro de Windows, restablecer la configuración de 
  Winsock y más.
 
-> Contenidos<br />
+> ####Contenidos<br />
+> <br />
 > <a href="#features">Características</a><br />
 > <a href="#requirements">Requerimientos</a><br />
 > <a href="#notes">Notas</a><br />
