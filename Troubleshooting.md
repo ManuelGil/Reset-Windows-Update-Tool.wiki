@@ -5,10 +5,10 @@ However, this process requires some threads to avoid problems during the search 
 
 > ### Contents
 > 
-> [Suitable method to restore components](#suitable-method) <br />
-> [Change invalid values in the registry](#change-registry) <br />
-> [Scan all protected system files](#sfc) <br />
-> [DISM for Windows 8, Windows 8.1 and Windows 10](#dism) <br />
+> [Suitable method to restore components](#suitable-method-to-restore-components) <br />
+> [Change invalid values in the registry](#change-invalid-values-in-the-registry) <br />
+> [Scan all protected system files](#scan-all-protected-system-files) <br />
+> [DISM for Windows 8, Windows 8.1 and Windows 10](#dism-for-windows-8-windows-81-and-windows-10) <br />
 > [Installing Updates](#installing-updates) <br />
 > [Online Solutions](#online-solutions)
 
