@@ -32,38 +32,3 @@ Because this tool can modify files and registry settings, it is important to kno
 The Terms and Conditions of Use are displayed on screen waiting to be accepted.
 
 Press the letter "Y" and the "Enter" key to agree. If you do not agree, you can choose to discontinue use this tool.
-
-
-## Usage
-
-This tool implements functions through command line. Some recovery functions are not available on all versions of Windows and the tool detects this type of availability to mitigate possible errors.
-
-Type the number of function and press "Enter" to applying these corrections.
-
-
-## Command line
-
-The Reset Windows Update Tool can be used for the command line in this way:
-
-```
- $ WURESET [/reset] [/search] [/clean:{temp|regs|sock}] [/sfc] [/dism:{scan|check|repair|clean}]
-```
-
-Parameter List:
-
-<dl>
-<dt>/reset</dt>
-<dd>Reset the Windows Update Components.</dd>
-<dt>/search</dt>
-<dd>Search updates.</dd>
-<dt>/clean</dt>
-<dd>Clean options.</dd>
-<dt>/sfc</dt>
-<dd>Scans all protected system files.</dd>
-<dt>/dism</dt>
-<dd>Dism options.</dd>
-<dt>/help</dt>
-<dd>Displays a help message.</dd>
-<dt>/version</dt>
-<dd>Displays a version message.</dd>
-</dl>
