@@ -6,7 +6,7 @@ Type the number of function and press "Enter" to applying these corrections.
 > ### Contents
 > 
 > [Run as administrator](#run-as-administrator) <br />
-> [Command line](#command-lines)
+> [Command line](#command-line)
 
 
 ## Run as administrator
