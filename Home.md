@@ -35,8 +35,8 @@ This document has been created to describe the process sequences for the correct
 > ### Contents
 > 
 > [Requirements](#requirements) <br />
-> [Reference](#reference) <br />
 > [Glossary](#glossary) <br />
+> [Reference](#reference) <br />
 > [License](#license)
 
 
