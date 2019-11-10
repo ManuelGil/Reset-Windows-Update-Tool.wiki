@@ -34,9 +34,9 @@ This document has been created to describe the process sequences for the correct
 
 > ### Contents
 > 
-> [Requirements](#requirements) <br>
-> [Glossary](#glossary) <br>
-> [Reference](#reference) <br>
+> [Requirements](#requirements) <br />
+> [Reference](#reference) <br />
+> [Glossary](#glossary) <br />
 > [License](#license)
 
 
@@ -69,14 +69,11 @@ If the operating system is not compatible with this tool, display an error messa
 
 ## Reference
 
-How do I reset Windows Update components?:
-[https://support.microsoft.com/en-us/kb/971058](https://support.microsoft.com/en-us/kb/971058).
+How do I reset Windows Update components?: [https://support.microsoft.com/en-us/kb/971058](https://support.microsoft.com/en-us/kb/971058).
 
-Use the System File Checker tool to repair missing or corrupted system files:
-[https://support.microsoft.com/en-us/kb/929833](https://support.microsoft.com/en-us/kb/929833).
+Use the System File Checker tool to repair missing or corrupted system files: [https://support.microsoft.com/en-us/kb/929833](https://support.microsoft.com/en-us/kb/929833).
 
-Fix Windows Update errors by using the DISM or System Update Readiness tool:
-[https://support.microsoft.com/en-us/kb/947821](https://support.microsoft.com/en-us/kb/947821).
+Fix Windows Update errors by using the DISM or System Update Readiness tool: [https://support.microsoft.com/en-us/kb/947821](https://support.microsoft.com/en-us/kb/947821).
 
 
 ## License
