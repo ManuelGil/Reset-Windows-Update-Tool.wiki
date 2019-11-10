@@ -1,5 +1,8 @@
 ### English :us:
   * [Home](https://github.com/ManuelGil/Reset-Windows-Update-Tool/wiki)
   * [Getting Started](https://github.com/ManuelGil/Reset-Windows-Update-Tool/wiki/Getting-Started)
+  * [Diagnostic](https://github.com/ManuelGil/Reset-Windows-Update-Tool/wiki/Diagnostic)
+  * [Troubleshooting](https://github.com/ManuelGil/Reset-Windows-Update-Tool/wiki/Troubleshooting)
+  * [FAQ](https://github.com/ManuelGil/Reset-Windows-Update-Tool/wiki/FAQ)
 ### Español :es:
   * [Home](https://github.com/ManuelGil/Reset-Windows-Update-Tool/wiki/Home-%5Bes%5D)
