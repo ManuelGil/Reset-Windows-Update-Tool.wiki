@@ -18,10 +18,10 @@ It is recommended to perform some tests to simplify the incident and to find the
 > 
 > [Restore Point](#restore-Point) <br />
 > [Removing temporary](#removing-temporary) <br />
-> [Reset Internet Explorer](#reset-iexplore) <br />
-> [Restart your PC](#reboot) <br />
-> [Reset the Winsock settings](#reset-winsock) <br />
-> [Automatically fix problem](#fix-it)
+> [Reset Internet Explorer](#reset-internet-explorer) <br />
+> [Restart your PC](#restart-your-pc) <br />
+> [Reset the Winsock settings](#reset-the-winsock-settings) <br />
+> [Automatically fix problem](#automatically-fix-problem)
 
 
 ## Restore Point
