@@ -141,7 +141,7 @@ $ WURESET [/reset][/search][/clean:{temp|regs|sock}][/sfc][/dism:{scan|check|rep
 		</td>
 		<td>
 			/dism:scan:repair:clean <br />
-			-dism:check:repair:clean
+			-dism:check:repair
 		</td>
 	</tr>
 	<tr>
