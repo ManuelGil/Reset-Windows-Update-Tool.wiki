@@ -5,9 +5,7 @@ The Reset Windows Update Tool has several support options as delete temporary fi
 > 
 > [Before starting](#before-starting) <br />
 > [Permits](#permits) <br />
-> [Terms and Conditions of Use](#terms) <br />
-> [Usage](#usage) <br />
-> [Command line](#cmd)
+> [Terms and Conditions of Use](#terms-and-conditions-of-use)
 
 
 ## Before starting
