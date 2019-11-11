@@ -1,5 +1,5 @@
 <div align="center">
-	<a href="http://wureset.com/">
+	<a href="https://www.wureset.com/">
 		<img src="https://github.com/ManuelGil/Reset-Windows-Update-Tool/blob/master/docs/images/wureset.png?raw=true" alt="Logo" height="300" width="300">
 	</a>
 </div>
@@ -18,12 +18,12 @@
 		<img src="https://img.shields.io/badge/license-MS--PL%20License-green.svg" alt="License">
 	</a>
 </div>
-
 <div align="center">
 	<a href="https://twitter.com/intent/follow?screen_name=wureset">
 		<img src="https://img.shields.io/twitter/follow/wureset.svg?style=social" alt="Twitter">
 	</a>
 </div>
+<br />
 
 Esta herramienta ha sido desarrollada para uso como herramienta de soporte para las opciones de reparación del sistema.
  Es posible restablecer los componentes de Windows Update. También es capaz de eliminar archivos temporales, escanear, 
