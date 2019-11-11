@@ -57,7 +57,7 @@ Si el sistema operativo no es compatible con esta herramienta, mostrará un mens
 <dt>Fix It</dt>
 <dd>es un programa de diagnóstico que permite detectar problemas que pueden comprometer el buen funcionamiento de Windows.</dd>
 <dt>Registry</dt>
-<dd>es una base de datos jerárquica central utilizada en Microsoft Windows 98, Windows CE, Windows NT y Windows 2000 con el fin de almacenar información necesaria para configurar el sistema para uno o varios usuarios, aplicaciones y dispositivos de hardware.</dd>
+<dd>es una base de datos jerárquica central introducida en Microsoft Windows 95 y Windows NT con el fin de almacenar información necesaria para configurar el sistema para uno o varios usuarios, aplicaciones y dispositivos de hardware.</dd>
 <dt>Restore point</dt>
 <dd>es una representación de un estado almacenado de los archivos de sistema del equipo.</dd>
 <dt>SFC</dt>
