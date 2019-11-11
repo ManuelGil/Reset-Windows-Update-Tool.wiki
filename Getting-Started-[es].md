@@ -5,7 +5,7 @@ La herramienta Reset Windows Update tiene varias opciones de soporte como elimin
 > 
 > [Antes de comenzar](#antes-de-comenzar) <br />
 > [Permisos](#permisos) <br />
-> [Términos y Condiciones de Uso](#terms-and-conditions-of-use)
+> [Términos y Condiciones de Uso](#términos-y-condiciones-de-uso)
 
 
 ## Antes de comenzar
