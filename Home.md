@@ -1,5 +1,5 @@
 <div align="center">
-	<a href="http://wureset.com/">
+	<a href="https://www.wureset.com/">
 		<img src="https://github.com/ManuelGil/Reset-Windows-Update-Tool/blob/master/docs/images/wureset.png?raw=true" alt="Logo" height="300" width="300">
 	</a>
 </div>
