@@ -44,7 +44,7 @@ The **Compatibility** tab is not available for some program icons. For these pro
 </div>
 <br />
 
-For more information, see [references](https://support.microsoft.com/en-us/help/922708/how-to-use-user-account-control-uac-in-windows-vista)
+For more information, see [references](https://support.microsoft.com/en-us/kb/922708)
 
 
 ## Command line
