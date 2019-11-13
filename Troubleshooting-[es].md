@@ -8,7 +8,7 @@ Sin embargo, este proceso requiere algunos hilos para evitar problemas durante l
 > [El método adecuado para restaurar los componentes](#el-método-adecuado-para-restaurar-los-componentes) <br />
 > [Cambiar los valores inválidos en el registro](#cambiar-los-valores-inválidos-en-el-registro) <br />
 > [Analizar todos los archivos protegidos del sistema](#analizar-todos-los-archivos-protegidos-del-sistema) <br />
-> [DISM para Windows 8, Windows 8.1 y Windows 10](#dism-para-windows-8,-Windows-8.1-y-Windows-10) <br />
+> [DISM para Windows 8, Windows 8.1 y Windows 10](#dism-para-windows-8-windows-81-y-windows-10) <br />
 > [Instalar actualizaciones](#instalar-actualizaciones) <br />
 > [Soluciones en línea](#soluciones-en-línea)
 
