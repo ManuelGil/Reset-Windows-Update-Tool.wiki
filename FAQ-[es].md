@@ -1,28 +1,28 @@
-Commonly asked questions about Reset Windows Update Tool.
+Preguntas más frecuentes acerca de la herramienta Reset Windows Update.
 
 
-> ### Contents
+> ### Contenidos
 > 
-> [Why it does not work in Windows XP/Vista?](#why-it-does-not-work-in-windows-xpvista) <br />
-> [Can I use it on Windows Server?](#can-i-use-it-on-windows-server) <br />
+> [¿Por qué no funciona en Windows XP/Vista?](#why-it-does-not-work-in-windows-xpvista) <br />
+> [¿Puedo usarlo en Windows Server?](#can-i-use-it-on-windows-server) <br />
 > [How can I help?](#how-can-i-help)
 
-## Why it does not work in Windows XP/Vista?
+## ¿Por qué no funciona en Windows XP/Vista?
 
-The script version of this tool can be restored to the Windows Update components in Windows XP/Vista. However, Microsoft ending the extended support of its Operative Systems in 2014 (Windows XP) and 2017 (Windows Vista).
+La versión script de esta herramienta puede restaurar los componentes de Windows Update en Windows XP/Vista. Sin embargo, Microsoft ha terminando el soporte extendido de su sistemas operativos en 2014 (Windows XP) y 2017 (Windows Vista).
 
-Visit the [Windows lifecycle fact sheet](https://support.microsoft.com/en-us/help/13853/windows-lifecycle-fact-sheet) for details.
+Visite [Hoja de datos del ciclo de vida de Windows](https://support.microsoft.com/es-es/kb/13853) para más detalles.
 
-## Can I use it on Windows Server?
+## ¿Puedo usarlo en Windows Server?
 
-This tool is compatible with Windows 8, 8.1 and 10. It is also compatible with Windows Server 2012, 2012 R2 and 2016.
+Esta herramienta es compatible con Windows 8, 8.1 y 10. También es compatible con Windows Server 2012, 2012 R2 y 2016.
 
-However, the use in Windows Server is not recommended since it can eliminate some configurations of Firewall, Domain and others.
+Sin embargo, no se recomienda el uso de Windows Server, ya que puede eliminar algunas configuraciones de servidor de Firewall, dominio y otros.
 
-## How can I help?
+## ¿Cómo puedo ayudar?
 
-You can help improve documentation, report errors or request features. You can even correct typographical errors. Do not feel like you have to be a developer to help.
+Usted puede ayudar a mejorar la documentación, informar errores o solicitar características. Puede incluso corregir errores tipográficos. No se sienta como si tuviera que ser un desarrollador para ayudar.
 
-Before creating bug reports, please search in the [GitHub Issue Tracker](https://github.com/ManuelGil/Reset-Windows-Update-Tool/issues) for existing issues or features in order to ensure we don't have duplicate requests.existing issues or features in order to ensure we don't have duplicate requests.
+Antes de la creación de informes de errores, por favor, busque en [GitHub Issue Tracker](https://github.com/ManuelGil/Reset-Windows-Update-Tool/issues)  los problemas o características existentes para asegurarse de que no tengamos solicitudes duplicadas.
 
-Please feel free to propose them. While it is not possible to guarantee that they can be applied to all, the requests will be taken into consideration.
+Por favor siéntase libre de proponerlos. Si bien no es posible garantizar que se puedan aplicar a todos, se tendrán en consideración las peticiones.
