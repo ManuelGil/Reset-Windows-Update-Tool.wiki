@@ -1,78 +1,78 @@
-Reset the Windows Update Components it is the first and main option to correct problems in Windows Update.
+Restablecer los componentes de Windows Update es la primera y principal opción para corregir problemas en Windows Update.
 
-However, this process requires some threads to avoid problems during the search of a solution.
+Sin embargo, este proceso requiere algunos hilos para evitar problemas durante la búsqueda de una solución.
 
 
-> ### Contents
+> ### Contenidos
 > 
-> [Suitable method to restore components](#suitable-method-to-restore-components) <br />
-> [Change invalid values in the registry](#change-invalid-values-in-the-registry) <br />
-> [Scan all protected system files](#scan-all-protected-system-files) <br />
-> [DISM for Windows 8, Windows 8.1 and Windows 10](#dism-for-windows-8-windows-81-and-windows-10) <br />
-> [Installing Updates](#installing-updates) <br />
-> [Online Solutions](#online-solutions)
+> [El método adecuado para restaurar los componentes](#el-método-adecuado-para-restaurar-los-componentes) <br />
+> [Cambiar los valores inválidos en el registro](#cambiar-los-valores-inválidos-en-el-registro) <br />
+> [Analizar todos los archivos protegidos del sistema](#analizar-todos-los-archivos-protegidos-del-sistema) <br />
+> [DISM para Windows 8, Windows 8.1 y Windows 10](#dism-para-windows-8,-Windows-8.1-y-Windows-10) <br />
+> [Instalar actualizaciones](#instalar-actualizaciones) <br />
+> [Soluciones en línea](#soluciones-en-línea)
 
 
-## Suitable method to restore components
+## El método adecuado para restaurar los componentes
 
-Before starting, remember to make a backup the registry.
+Antes de empezar, recuerde hacer una copia de seguridad del registro.
 
-Then select the option "Reset Windows Update Components". This option will stop Windows Update services, while cleaning the components and restore the initial settings.
+A continuación, seleccione la opción "Restablecer los componentes de Windows Update". Esta opción detendrá los servicios de Windows Update, mientras limpia los componentes y restaura la configuración inicial.
 
-After, Install the latest Windows Update Agent: [https://support.microsoft.com/en-us/kb/949104](https://support.microsoft.com/en-us/kb/949104).
+Después, instale el último Agente de Windows Update: [https://support.microsoft.com/es-es/kb/949104](https://support.microsoft.com/es-es/kb/949104).
 
-Finally, restart your PC to save the changes.
+Por último, reinicie su PC para guardar los cambios.
 
-If an error occurs during the process, the Windows services can be found in poor condition and requires repair.
-
-
-## Change invalid values in the registry
-
-Serious problems might occur if you modify the registry incorrectly. Before you modify it, make a back up the registry for its restoration in case problems occur.
-
-The option "Change invalid values in the registry" create a registry backup on the Windows desktop.
-
-After creating the backup, invalid values in the registry are changed. This corrects the errors: 0x8000FFFF, 0x80240020, 0x80070646, and others.
-
-For restore the registry, select "Merge" on the contextual menu.
+Si se produce un error durante el proceso, los servicios de Windows se encuentran en mal estado y requiere reparación.
 
 
-## Scan all protected system files
+## Cambiar los valores inválidos en el registro
 
-Other option to correct problems is "Scan all protected system files". This option scan for corruptions in Windows system files and restore corrupted files.
+Pueden producirse problemas graves si se modifica incorrectamente el registro. Antes de modificarlo, haga una copia de seguridad del registro para su restauración en caso de que ocurran problemas.
 
-Remember restart your PC to save the changes.
+La opción "Cambiar valores inválidos en el registro" crear una copia de seguridad del registro en el escritorio de Windows.
 
+Después de la creación de la copia de seguridad, los valores inválidos en el registro son cambiados. Esto corrige los errores: 0x8000ffff, 0x80240020, 0x80070646, entre otros.
 
-## DISM for Windows 8, Windows 8.1 and Windows 10
-
-The Deployment Image Servicing and Management (DISM.exe) is a command-line tool that can be used to fix Windows corruption errors.
-
-The Reset Windows Update Tool incorporates lines about DISM commands to repair Windows. The options of repair with DISM are:
-
-  * Scan the image to check for corruption
-  * Check the detected corruptions
-  * Repair the image
-  * Clean up the superseded components
-
-For repair Windows, select these options in the same sequence. Selecting each option, a process message should appear.
-
-It may take several minutes for the command operation to be complete. Remember restart your PC after executing each command.
-
-For Windows Vista and Windows 7, use System Update Readiness tool: [https://support.microsoft.com/en-us/kb/947821#bookmark-checksur](https://support.microsoft.com/en-us/kb/947821#bookmark-checksur).
-
-If Windows is non-repairable, you should reinstall the system.
+Para restaurar el registro, seleccione "Combinar" en el menú contextual.
 
 
-## Installing Updates
+## Analizar todos los archivos protegidos del sistema
 
-To start installing updates, you can go to Windows Update through of option "Search Updates".
+Otra opción para corregir problemas es "Analizar todos los archivos protegidos del sistema". Esta opción escanea en busca de daños en los archivos del sistema de Windows y restaura los archivos dañados.
 
-During the installation of updates, it is recommended to install 5 to 20 updates (Only Windows 7, Windows 8, Windows 8.1).
+Recuerde reiniciar su PC para guardar los cambios.
 
 
-## Online Solutions
+## DISM para Windows 8, Windows 8.1 y Windows 10
 
-The Reset Windows Update Tool repair some errors on the installing updates. But there are some errors that are not repairable with this tool.
+La herramienta Deployment Image Servicing and Management (DISM.exe) es una herramienta de línea de comandos que se puede utilizar para corregir los errores de corrupción de Windows.
 
-You can find solutions on the website of Microsoft selected the option "Explore other online solutions". This option open the website of Microsoft.
+La herramienta de Reset Windows Update incorpora líneas sobre el comando DISM para reparar Windows. Las opciones de reparación con DISM son:
+
+  * Escanear la imagen para comprobar si hay corrupción
+  * Comprobar las corrupciones detectadas
+  * Reparar la imagen de Windows
+  * Limpiar los componentes reemplazados
+
+Para la reparación de Windows, seleccione estas opciones en la misma secuencia. Al seleccionar cada opción, debería aparecer un mensaje de proceso.
+
+Puede tomar varios minutos para que la operación de comandos sea completada. Recuerde reiniciar su PC después de ejecutar cada comando.
+
+En Windows Vista y Windows 7, use System Update Readiness tool: [https://support.microsoft.com/es-es/kb/947821#bookmark-checksur](https://support.microsoft.com/es-es/kb/947821#bookmark-checksur).
+
+Si Windows no se puede reparar, se debe volver a instalar el sistema.
+
+
+## Instalar actualizaciones
+
+Para iniciar la instalación de actualizaciones, puede ir a Windows Update a través de la opción "Buscar actualizaciones".
+
+Durante la instalación de actualizaciones, se recomienda instalar 5 a 20 actualizaciones (sólo para Windows 7, Windows 8, Windows 8.1).
+
+
+## Soluciones en línea
+
+La herramienta Reset Windows Update reparar algunos errores en la instalación de actualizaciones, pero hay algunos errores que no se pueden reparar con esta herramienta.
+
+Usted puede encontrar soluciones en el sitio web de Microsoft. Para ello seleccione la opción "Explorar otras soluciones en línea". Esta opción abre la página web de Microsoft.
