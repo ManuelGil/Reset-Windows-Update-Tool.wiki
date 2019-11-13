@@ -3,7 +3,7 @@ Reset the Windows Update Components it is the first and main option to correct p
 However, this process requires some threads to avoid problems during the search of a solution.
 
 
-> ### Contenids
+> ### Contents
 > 
 > [Suitable method to restore components](#suitable-method-to-restore-components) <br />
 > [Change invalid values in the registry](#change-invalid-values-in-the-registry) <br />
