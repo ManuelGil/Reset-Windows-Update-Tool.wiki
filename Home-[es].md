@@ -78,4 +78,4 @@ Corregir errores de Windows Update con las herramientas DISM o System Update Rea
 
 ## Licencia
 
-Reset Windows Update Tool está icenciado bajo la licencia de MS-PL - ver [Microsoft Public License](https://opensource.org/licenses/MS-PL) para más detalles.
+Reset Windows Update Tool está licenciado bajo la licencia de MS-PL - ver [Microsoft Public License](https://opensource.org/licenses/MS-PL) para más detalles.
