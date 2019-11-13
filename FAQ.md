@@ -12,7 +12,7 @@ Commonly asked questions about Reset Windows Update Tool.
 
 The script version of this tool can be restored to the Windows Update components in Windows XP/Vista. However, Microsoft ending the extended support of its Operative Systems in 2014 (Windows XP) and 2017 (Windows Vista).
 
-Visit the [Windows lifecycle fact sheet](https://support.microsoft.com/en-us/help/13853/windows-lifecycle-fact-sheet) for details.
+Visit the [Windows lifecycle fact sheet](https://support.microsoft.com/en-us/kb/13853) for details.
 
 
 ## Can I use it on Windows Server?
