@@ -1,29 +1,15 @@
 Restablecer los componentes de Windows Update es la primera y principal opción para corregir problemas en Windows Update.
 
-Sin embargo, este proceso requiere algunos hilos para evitar problemas durante la búsqueda de una solución.
+Sin embargo, este proceso requiere algunos pasos para evitar problemas durante la búsqueda de una solución.
 
 
 > ### Contenidos
 > 
-> [El método adecuado para restaurar los componentes](#el-método-adecuado-para-restaurar-los-componentes) <br />
 > [Cambiar los valores inválidos en el registro](#cambiar-los-valores-inválidos-en-el-registro) <br />
 > [Analizar todos los archivos protegidos del sistema](#analizar-todos-los-archivos-protegidos-del-sistema) <br />
 > [DISM para Windows 8, Windows 8.1 y Windows 10](#dism-para-windows-8-windows-81-y-windows-10) <br />
 > [Instalar actualizaciones](#instalar-actualizaciones) <br />
 > [Soluciones en línea](#soluciones-en-línea)
-
-
-## El método adecuado para restaurar los componentes
-
-Antes de empezar, recuerde hacer una copia de seguridad del registro.
-
-A continuación, seleccione la opción "Restablecer los componentes de Windows Update". Esta opción detendrá los servicios de Windows Update, mientras limpia los componentes y restaura la configuración inicial.
-
-Después, instale el último Agente de Windows Update: [https://support.microsoft.com/es-es/kb/949104](https://support.microsoft.com/es-es/kb/949104).
-
-Por último, reinicie su PC para guardar los cambios.
-
-Si se produce un error durante el proceso, los servicios de Windows se encuentran en mal estado y requiere reparación.
 
 
 ## Cambiar los valores inválidos en el registro
