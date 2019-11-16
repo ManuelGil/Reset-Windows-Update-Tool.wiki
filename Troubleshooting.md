@@ -1,29 +1,15 @@
 Reset the Windows Update Components it is the first and main option to correct problems in Windows Update.
 
-However, this process requires some threads to avoid problems during the search of a solution.
+However, this process requires some steps to avoid problems during the search of a solution.
 
 
 > ### Contents
 > 
-> [Suitable method to restore components](#suitable-method-to-restore-components) <br />
 > [Change invalid values in the registry](#change-invalid-values-in-the-registry) <br />
 > [Scan all protected system files](#scan-all-protected-system-files) <br />
 > [DISM for Windows 8, Windows 8.1 and Windows 10](#dism-for-windows-8-windows-81-and-windows-10) <br />
 > [Installing Updates](#installing-updates) <br />
 > [Online Solutions](#online-solutions)
-
-
-## Suitable method to restore components
-
-Before starting, remember to make a backup the registry.
-
-Then select the option "Reset Windows Update Components". This option will stop Windows Update services, while cleaning the components and restore the initial settings.
-
-After, Install the latest Windows Update Agent: [https://support.microsoft.com/en-us/kb/949104](https://support.microsoft.com/en-us/kb/949104).
-
-Finally, restart your PC to save the changes.
-
-If an error occurs during the process, the Windows services can be found in poor condition and requires repair.
 
 
 ## Change invalid values in the registry
