@@ -26,6 +26,11 @@ Finally, restart your PC to save the changes.
 
 If Windows Update Service won't stop then run this tool on safe mode.
 
+<div align="center">
+	<img src="https://github.com/ManuelGil/Reset-Windows-Update-Tool/blob/master/docs/images/failed.png?raw=true" alt="failed">
+</div>
+<br />
+
 Most of the ways you access Safe Mode involve getting into the Windows recovery environment first.
 
 The easiest way to get to the recovery environment is to hold down the Shift key while clicking Restart.
