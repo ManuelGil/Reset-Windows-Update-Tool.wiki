@@ -26,6 +26,11 @@ Finalmente, reinicie su PC para guardar los cambios.
 
 Si el Servicio de Windows Update no se detiene, ejecute esta herramienta en modo seguro.
 
+<div align="center">
+	<img src="https://github.com/ManuelGil/Reset-Windows-Update-Tool/blob/master/docs/images/failed.png?raw=true" alt="failed">
+</div>
+<br />
+
 La mayoría de las formas en que accede al Modo seguro implica primero ingresar al entorno de recuperación de Windows.
 
 La forma más fácil de llegar al entorno de recuperación es mantener presionada la tecla Mayús mientras hace clic en Reiniciar.
