@@ -14,3 +14,5 @@
   * [Reset Components](https://github.com/ManuelGil/Reset-Windows-Update-Tool/wiki/Reset-Components-%5Bes%5D)
   * [Troubleshooting](https://github.com/ManuelGil/Reset-Windows-Update-Tool/wiki/Troubleshooting-%5Bes%5D)
   * [FAQ](https://github.com/ManuelGil/Reset-Windows-Update-Tool/wiki/FAQ-%5Bes%5D)
+### Español :it:
+  * [Home](https://github.com/ManuelGil/Reset-Windows-Update-Tool/wiki/Home-%5Bit%5D)
