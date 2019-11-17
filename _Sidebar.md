@@ -16,3 +16,5 @@
   * [FAQ](https://github.com/ManuelGil/Reset-Windows-Update-Tool/wiki/FAQ-%5Bes%5D)
 ### Español :it:
   * [Home](https://github.com/ManuelGil/Reset-Windows-Update-Tool/wiki/Home-%5Bit%5D)
+  * [Getting Started](https://github.com/ManuelGil/Reset-Windows-Update-Tool/wiki/Getting-Started-%5Bit%5D)
+
