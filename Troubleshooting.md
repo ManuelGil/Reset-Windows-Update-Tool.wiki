@@ -1,4 +1,4 @@
-Reset the Windows Update Components it is the first and main option to correct problems in Windows Update.
+Reset the Windows Update Components is the first and main option to correct problems in Windows Update.
 
 However, this process requires some steps to avoid problems during the search of a solution.
 
