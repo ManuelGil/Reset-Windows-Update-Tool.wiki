@@ -5,7 +5,7 @@ Lo strumento Reimposta Windows Update ha diverse opzioni di supporto come l'elim
 > 
 > [Prima di iniziare](#prima-di-iniziare) <br />
 > [Permessi](#permessi) <br />
-> [Termini e condizioni d'uso](#Termini-e-condizioni-duso)
+> [Termini e condizioni d'uso](#termini-e-condizioni-duso)
 
 
 ## Prima di iniziare
