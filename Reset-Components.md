@@ -15,7 +15,7 @@ Before starting, remember to make a backup the registry.
 
 Then select the option "Reset Windows Update Components". This option will stop Windows Update services, while cleaning the components and restore the initial settings.
 
-You will see that it started to reset Windows Update Components automatically. Within a minute it completes the process.
+You will see that it started to reset Windows Update Components automatically. In a few minutes the process will be completed.
 
 After that, Install the latest Windows Update Agent: [https://support.microsoft.com/en-us/kb/949104](https://support.microsoft.com/en-us/kb/949104).
 
