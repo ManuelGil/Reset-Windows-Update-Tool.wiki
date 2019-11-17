@@ -6,7 +6,7 @@ Esta herramienta fue diseñada principalmente para resolver problemas relacionad
 > ### Contenidos
 > 
 > [Restablecer los Componentes de Windows Update](#restablecer-los-componentes-de-windows-update) <br />
-> [The Windows Update service could not be stopped](#the-windows-update-service-could-not-be-stopped)
+> [The Windows Update service could not be stopped](#el-servicio-de-actualización-de-windows-no-se-pudo-detener)
 
 
 ## Restablecer los Componentes de Windows Update
