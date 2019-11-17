@@ -5,7 +5,7 @@ Preguntas más frecuentes acerca de la herramienta Reset Windows Update.
 > 
 > [¿Por qué no funciona en Windows XP/Vista?](#por-qué-no-funciona-en-windows-xpvista) <br />
 > [¿Puedo usarlo en Windows Server?](#puedo-usarlo-en-windows-server) <br />
-> [How can I help?](#cómo-puedo-ayudar)
+> [¿Cómo puedo ayudar?](#cómo-puedo-ayudar)
 
 ## ¿Por qué no funciona en Windows XP/Vista?
 
