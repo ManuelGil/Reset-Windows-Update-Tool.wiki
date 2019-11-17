@@ -19,4 +19,5 @@
   * [Getting Started](https://github.com/ManuelGil/Reset-Windows-Update-Tool/wiki/Getting-Started-%5Bit%5D)
   * [Usage](https://github.com/ManuelGil/Reset-Windows-Update-Tool/wiki/Usage-%5Bit%5D)
   * [Diagnostic](https://github.com/ManuelGil/Reset-Windows-Update-Tool/wiki/Diagnostic-%5Bit%5D)
+  * [Reset Components](https://github.com/ManuelGil/Reset-Windows-Update-Tool/wiki/Reset-Components-%5Bit%5D)
 
