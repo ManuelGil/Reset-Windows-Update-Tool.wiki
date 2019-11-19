@@ -22,4 +22,4 @@
   * [Reset Components](https://github.com/ManuelGil/Reset-Windows-Update-Tool/wiki/Reset-Components-%5Bit%5D)
   * [Troubleshooting](https://github.com/ManuelGil/Reset-Windows-Update-Tool/wiki/Troubleshooting-%5Bit%5D)
   * [FAQ](https://github.com/ManuelGil/Reset-Windows-Update-Tool/wiki/FAQ-%5Bit%5D)
-
+### Português :brazil:
