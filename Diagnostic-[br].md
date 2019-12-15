@@ -1,196 +1,72 @@
-Esta ferramenta implementa funções através da linha de comando. Algumas funções de recuperação não estão disponíveis em todas as versões do Windows e a ferramenta detecta esse tipo de disponibilidade para reduzir possíveis erros.
+O conteúdo principal desta ferramenta é redefinir os componentes do Windows Update. No entanto, seu desenvolvimento nos permite realizar outros processos para solucionar problemas.
 
-Digite o número da função e pressione "Enter" para aplicar essas correções
+Os processos de correção podem ser divididos em três grupos:
+
+<dl>
+<dt>Processos de controle</dt>
+<dd>estes são processos simples que podem envolver pequenas alterações no sistema, por exemplo: Restaurar conexões com a Internet ou reiniciar o computador.<dd>
+<dt>Processos de correção</dt>
+<dd>são eles que nos permitem resolver problemas importantes no sistema, por exemplo: Redefinir componentes do Windows Update ou verificar arquivos de sistema protegidos.</dd>
+<dt>Processos invasivos</dt>
+<dd>eles são os que sugerem reparar ou reinstalar o sistema.</dd>
+</dl>
+
+É recomendável executar alguns testes para simplificar o incidente e encontrar a melhor solução.
 
 
 > ### Conteúdo
 > 
-> [Executar como administrador](#executar-como-administrador) <br />
-> [Linha de comando](#linha-de-comando)
+> [Ponto de restauração](#ponto-de-restauração) <br />
+> [Remover arquivos temporários](#remover-arquivos-temporários) <br />
+> [Redefinir o Internet Explorer](#redefinir-o-internet-explorer) <br />
+> [Reinicie seu PC](#reinicie-seu-pc) <br />
+> [Alterar configurações do Winsock](#alterar-configurações-do-winsock) <br />
+> [Ferramentas Fix-it](#ferramentas-fix-it)
 
 
-## Executar como administrador
+## Ponto de restauração
 
-**User Account Control** (UAC) é um recurso obrigatório de controle de acesso introduzido nos sistemas operacionais Windows Vista e Windows Server 2008 da Microsoft, com uma versão mais descontraída também presente no Windows 7 , Windows Server 2008 R2, Windows 8, Windows Server 2012 e Windows 10. Seu objetivo é melhorar a segurança do Microsoft Windows, limitando o software do aplicativo a privilégios de usuário padrão até que um administrador autorize um aumento ou elevação. Dessa maneira, somente aplicativos confiáveis ​​do usuário podem receber privilégios administrativos, e o malware deve ser impedido de comprometer o sistema operacional. Em outras palavras, uma conta de usuário pode ter privilégios de administrador atribuídos, mas os aplicativos que o usuário executa não herdam esses privilégios, a menos que sejam aprovados previamente ou explicitamente autorizados pelo usuário.
+Caso algo falhe, o computador pode ser restaurado no último ponto de restauração.
 
+Para criar um ponto de restauração, no menu principal, selecione a primeira opção. Esta opção abre a janela de proteção do sistema.
 
-### Como executar um programa como administrador
+Nesse local, você pode criar um ponto de restauração. Basta pressionar o botão "Criar".
 
-Para executar um programa como administrador, siga estas etapas:
-
-  1. Clique no ícone usado para executar o programa e clique em **Executar como administrador**.
-  2. Quando for solicitada uma senha ou confirmação de administrador, digite a senha do administrador ou clique em **continuar**.
-
-Para alguns ícones de programa, a opção **Executar como administrador** não está disponível no menu de contexto. Para esses ícones de programa, siga estas etapas:
-
-  1. Clique no ícone usado para executar o programa e clique em **Propriedades**. Na guia **atalho** da caixa **destino** contém o local e o nome do arquivo do programa.
-  2. Abra a pasta que contém o arquivo de programa.
-  3. Clique no arquivo do programa e clique em **Executar como administrador**. ![User Account Control permission](https://sawinternal.blob.core.windows.net/gds-images/support/kbgraphics/public/en-us/securityshield.jpg) Se você for solicitado uma senha de administrador ou confirmação, digite a senha ou clique em **continuar**.
-
-Se você precisar executar um programa como administrador, é aconselhável configurá-lo para ser executado automaticamente como administrador. Para fazer isso, execute as seguintes etapas:
-
-  1. Clique no ícone usado para executar o programa e clique em **Propriedades**.
-  2. Na guia **compatibilidade**, clique para selecionar a caixa de seleção **execute este programa como administrador** e clique em **OK**.
-
-A guia **compatibilidade** não está disponível para alguns ícones de programa. Para esses ícones de programa, siga estas etapas:
-
-  1. Clique no ícone usado para executar o programa e clique em **Propriedades**. Na guia **atalho** da caixa **destino** contém o local e o nome do arquivo do programa.
-  2. Abra a pasta que contém o arquivo de programa.
-  3. Clique no arquivo do programa e clique em **Propriedades**.
-  4. Na guia **compatibilidade**, clique para selecionar a caixa de seleção **execute este programa como administrador** e clique em **OK**.
-
-<div align="center">
-	<img src="https://github.com/ManuelGil/Reset-Windows-Update-Tool/blob/master/docs/images/runas.gif?raw=true" alt="runas">
-</div>
-<br />
-
-Para mais informações, consulte a [referência](https://support.microsoft.com/pt-br/kb/922708)
+Se esta opção estiver desativada, pressione o botão "Configurar" e selecione "Ativar proteção do sistema".
 
 
-## Linha de comando
+## Remover arquivos temporários
 
-Reset Windows Update Tool pode ser usado na linha de comando da seguinte maneira:
+Para excluir arquivos temporários, selecione a opção "Excluir arquivos temporários do Windows". Esta opção remove automaticamente arquivos temporários.
 
-```
-$ WURESET [/reset][/search][/clean:{temp|regs|sock}][/sfc][/dism:{scan|check|repair|clean}]
-```
 
-**Lista de Parâmetros**
+## Redefinir o Internet Explorer
 
-<table border="0" cellpadding="4">
-	<tr>
-		<th>
-			Parâmetro
-		</th>
-		<th>
-			Descrição
-		</th>
-		<th>
-			Abreviação
-		</th>
-		<th>
-			Exemplo
-		</th>
-	</tr>
-	<tr>
-		<td>
-			reset
-		</td>
-		<td>
-			Redefina os componentes do Windows Update.
-		</td>
-		<td>
-		</td>
-		<td>
-			/reset <br />
-			-reset
-		</td>
-	</tr>
-	<tr>
-		<td>
-			search
-		</td>
-		<td>
-			Verifique se há atualizações.
-		</td>
-		<td>
-		</td>
-		<td>
-			/search <br />
-			-search
-		</td>
-	</tr>
-	<tr>
-		<td>
-			clean
-		</td>
-		<td>
-			Opções de limpeza.
-		</td>
-		<td>
-		</td>
-		<td>
-			/clean:temp <br />
-			/clean:regs:temp <br />
-			-clean:temp <br />
-			-clean:sock
-		</td>
-	</tr>
-	<tr>
-		<td>
-			sfc
-		</td>
-		<td>
-			Examine todos os arquivos protegidos do sistema.
-		</td>
-		<td>
-		</td>
-		<td>
-			/sfc <br />
-			-sfc
-		</td>
-	</tr>
-	<tr>
-		<td>
-			dism
-		</td>
-		<td>
-			Opções do DISM.
-		</td>
-		<td>
-		</td>
-		<td>
-			/dism:scan:repair:clean <br />
-			-dism:check:repair
-		</td>
-	</tr>
-	<tr>
-		<td>
-			help
-		</td>
-		<td>
-			Mostre uma mensagem de ajuda.
-		</td>
-		<td>
-			<b>h</b> o <b>?</b>
-		</td>
-		<td>
-			/help <br />
-			/h <br />
-			/? <br />
-			-help <br />
-			-h <br />
-			-?
-		</td>
-	</tr>
-	<tr>
-		<td>
-			version
-		</td>
-		<td>
-			Mostra uma mensagem de versão.
-		</td>
-		<td>
-			<b>v</b>
-		</td>
-		<td>
-			/version <br />
-			/v <br />
-			-version <br />
-			-v
-		</td>
-	</tr>
-</table>
+Para redefinir o Internet Explorer, selecione a opção "Abrir opções do Internet Explorer". Abra as opções da Internet.
 
-**Amostra de uso:**
+Nesta janela, selecione a guia "Avançado" e pressione o botão "Redefinir".
 
-<div align="center">
-	<img src="https://github.com/ManuelGil/Reset-Windows-Update-Tool/blob/master/docs/images/commands.gif?raw=true" alt="command line">
-</div>
-<br />
 
-Para verificar a versão
+## Reinicie seu PC
 
-<div align="center">
-	<img src="https://github.com/ManuelGil/Reset-Windows-Update-Tool/blob/master/docs/images/version.gif?raw=true" alt="version">
-</div>
+Sempre que um processo de solução do sistema é realizado, é recomendável reiniciar o computador para salvar as alterações.
+
+Você pode reiniciar o seu PC manualmente ou automaticamente através da opção "Reiniciar o seu PC". Essa opção permite 1 minuto para salvar o trabalho que está sendo realizado.
+
+
+## Alterar configurações do Winsock
+
+Para restaurar as conexões com a Internet, selecione a opção "Redefinir configurações do Winsock".
+
+Essa opção restaura as configurações de acesso à Internet, remove as restrições de acesso e corrige erros como 0x8024042C e outros.
+
+
+## Ferramentas Fix-it
+
+É recomendável executar a ferramenta Fix-It para Windows Update. Para isso, selecione a opção "Explorar outras soluções locais".
+
+O "Solução de problemas com o Windows Update" mostra um código de erro que nos ajudará a encontrar a solução para o nosso incidente. Se esta opção não mostrar o código de erro, uma ferramenta "Fix-it" poderá ser baixada para procurar o código de erro.
+
+Windows 7, Windows 8, Windows 8.1: [http://go.microsoft.com/?linkid=9830262](http://go.microsoft.com/?linkid=9830262)
+
+Windows 10: [http://aka.ms/diag_wu](http://aka.ms/diag_wu)
