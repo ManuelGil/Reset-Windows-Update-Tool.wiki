@@ -1,38 +1,64 @@
-Se você tiver um problema contínuo com falhas do Windows Update, é hora de redefinir os Componentes do Windows Update para o valor padrão.
+Redefinir os componentes do Windows Update é a primeira e principal opção para corrigir problemas no Windows Update.
 
-Esta ferramenta foi projetada principalmente para resolver problemas relacionados aos componentes do Windows Update.
+No entanto, esse processo requer algumas etapas para evitar problemas ao procurar uma solução.
 
 
 > ### Conteúdo
 > 
-> [Redefinir componentes do Windows Update](#redefinir-componentes-do-windows-update) <br />
-> [Não foi possível parar o serviço de atualização do Windows](#não-foi-possível-parar-o-serviço-de-atualização-do-windows)
+> [Alterar valores inválidos no registro](#alterar-valores-inválidos-no-registro) <br />
+> [Verificar todos os arquivos protegidos do sistema](#verificar-todos-os-arquivos-protegidos-do-sistema) <br />
+> [DISM para Windows 8, Windows 8.1 e Windows 10](#dism-para-windows-8-windows-81-e-windows-10) <br />
+> [Instalar atualizações](#instalar-atualizações) <br />
+> [Soluções online](#soluções-online)
 
 
-## Redefinir componentes do Windows Update
+## Alterar valores inválidos no registro
 
-Antes de começar, lembre-se de fazer uma cópia de backup do registro do Windows.
+Problemas sérios podem ocorrer se o registro for modificado incorretamente. Antes de modificá-lo, faça uma cópia de backup do registro para restauração, caso ocorram problemas.
 
-Em seguida, selecione a opção "Redefinir componentes do Windows Update". Esta opção interromperá os serviços do Windows Update, enquanto limpa os componentes e restaura a configuração inicial.
+A opção "Alterar valores inválidos no registro" cria uma cópia de backup do registro na área de trabalho do Windows.
 
-Você verá que ele começou a redefinir os componentes do Windows Update automaticamente. Em alguns minutos, o processo será concluído.
+Após a criação do backup, os valores inválidos no registro são alterados. Isso corrige os erros: 0x8000ffff, 0x80240020, 0x80070646, entre outros.
 
-Depois disso, instale o agente mais recente do Windows Update: [https://support.microsoft.com/pt-br/kb/949104](https://support.microsoft.com/pt-br/kb/949104).
-
-Por fim, reinicie o seu PC para salvar as alterações.
+Para restaurar o registro, selecione "Mesclar" no menu de contexto.
 
 
-## Não foi possível parar o serviço de atualização do Windows
+## Verificar todos os arquivos protegidos do sistema
 
-Se o Windows Update Service não parar, execute esta ferramenta no modo de segurança.
+Outra opção para corrigir problemas é "Verificar todos os arquivos protegidos do sistema". Esta opção verifica se há danos nos arquivos do sistema Windows e restaura os arquivos danificados.
 
-<div align="center">
-	<img src="https://github.com/ManuelGil/Reset-Windows-Update-Tool/blob/master/docs/images/failed.png?raw=true" alt="failed">
-</div>
-<br />
+Lembre-se de reiniciar o seu PC para salvar as alterações.
 
-A maioria das maneiras de acessar o Modo de segurança envolve a entrada no ambiente de recuperação do Windows.
 
-A maneira mais fácil de alcançar o ambiente de recuperação é manter a tecla Shift pressionada enquanto clica em Reiniciar.
+## DISM para Windows 8, Windows 8.1 e Windows 10
 
-Se o erro persistir, a instalação do Windows pode estar em más condições e requer reparo ou reinstalação.
+A Ferramenta de Gerenciamento e Manutenção de Imagens de Implantação (DISM.exe) é uma ferramenta de linha de comando que pode ser usada para corrigir erros de corrupção do Windows.
+
+A ferramenta Redefinir o Windows Update incorpora linhas no comando DISM para reparar o Windows. As opções de reparo com o DISM são:
+
+  * Digitalize a imagem para verificar se há corrupção
+  * Verifique as corrupções detectadas
+  * Reparar imagem do Windows
+  * Limpe os componentes substituídos
+
+Para reparo do Windows, selecione essas opções na mesma sequência. Ao selecionar cada opção, uma mensagem do processo deve aparecer.
+
+Pode levar alguns minutos para a operação do comando ser concluída. Lembre-se de reiniciar o seu PC após executar cada comando.
+
+No Windows Vista e Windows 7, use a ferramenta System Update Readiness: [https://support.microsoft.com/pt-br/kb/947821#bookmark-checksur](https://support.microsoft.com/pt-br/kb/947821#bookmark-checksur).
+
+Se o Windows não puder ser reparado, o sistema deverá ser reinstalado.
+
+
+## Instalar atualizações
+
+Para começar a instalar atualizações, você pode acessar o Windows Update através da opção "Verificar atualizações".
+
+Durante a instalação das atualizações, é recomendável instalar de 5 a 20 atualizações (apenas para Windows 7, Windows 8, Windows 8.1).
+
+
+## Soluções online
+
+A ferramenta Redefinir o Windows Update corrige alguns erros na instalação das atualizações, mas existem alguns que não podem ser reparados com essa ferramenta.
+
+Você pode encontrar soluções no site da Microsoft. Para fazer isso, selecione a opção "Explorar outras soluções online". Esta opção abre o site da Microsoft.
