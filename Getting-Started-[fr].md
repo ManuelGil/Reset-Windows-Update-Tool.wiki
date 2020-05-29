@@ -3,9 +3,9 @@ L'outil de réinitialisation de Windows Update propose plusieurs options de supp
 
 > ### Contenu
 > 
-> [Avant de commencer](#before-starting) <br />
-> [Permis](#permits) <br />
-> [Termes et conditions d'utilisation](#terms-and-conditions-of-use)
+> [Avant de commencer](#avant-de-commencerg) <br />
+> [Permis](#permis) <br />
+> [Termes et conditions d'utilisation](#termes-et-conditions-dutilisation)
 
 
 ## Avant de commencer
