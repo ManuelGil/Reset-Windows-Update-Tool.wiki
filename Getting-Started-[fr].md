@@ -3,7 +3,7 @@ L'outil de réinitialisation de Windows Update propose plusieurs options de supp
 
 > ### Contenu
 > 
-> [Avant de commencer](#avant-de-commencerg) <br />
+> [Avant de commencer](#avant-de-commencer) <br />
 > [Permis](#permis) <br />
 > [Termes et conditions d'utilisation](#termes-et-conditions-dutilisation)
 
