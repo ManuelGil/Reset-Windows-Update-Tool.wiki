@@ -32,3 +32,4 @@
   * [FAQ](https://github.com/ManuelGil/Reset-Windows-Update-Tool/wiki/FAQ-%5Bbr%5D)
 ### Français :fr:
   * [Home](https://github.com/ManuelGil/Reset-Windows-Update-Tool/wiki/Home-%5Bfr%5D)
+  * [Getting Started](https://github.com/ManuelGil/Reset-Windows-Update-Tool/wiki/Getting-Started-%5Bfr%5D)
