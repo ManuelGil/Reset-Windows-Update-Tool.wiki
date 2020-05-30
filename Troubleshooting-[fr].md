@@ -5,11 +5,11 @@ Cependant, ce processus nécessite certaines étapes pour éviter les problèmes
 
 > ### Contenu
 > 
-> [Modifier les valeurs non valides dans le registre](#change-invalid-values-in-the-registry) <br />
-> [Analyser tous les fichiers système protégés](#scan-all-protected-system-files) <br />
-> [DISM pour Windows 8, Windows 8.1 et Windows 10](#dism-for-windows-8-windows-81-and-windows-10) <br />
-> [Installation de mises à jour](#installing-updates) <br />
-> [Solutions en ligne](#online-solutions)
+> [Modifier les valeurs non valides dans le registre](#modifier-les-valeurs-non-valides-dans-le-registre) <br />
+> [Analyser tous les fichiers système protégés](#analyser-tous-les-fichiers-système-protégés) <br />
+> [DISM pour Windows 8, Windows 8.1 et Windows 10](#dism-pour-windows-8-windows-81-et-windows-10) <br />
+> [Installation de mises à jour](#installation-de-mises-à-jour) <br />
+> [Solutions en ligne](#solutions-en-ligne)
 
 
 ## Modifier les valeurs non valides dans le registre
