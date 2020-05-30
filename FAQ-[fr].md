@@ -3,9 +3,9 @@ Questions fréquemment posées sur l'outil de réinitialisation de Windows Updat
 
 > ### Contents
 > 
-> [Why it does not work in Windows XP/Vista/7?](#why-it-does-not-work-in-windows-xpvista7) <br />
-> [Can I use it on Windows Server?](#can-i-use-it-on-windows-server) <br />
-> [How can I help?](#how-can-i-help)
+> [Why it does not work in Windows XP/Vista/7?](#pourquoi-cela-ne-fonctionne-t-il-pas-sous-windows-xpvista7) <br />
+> [Can I use it on Windows Server?](#puis-je-lutiliser-sur-windows-server) <br />
+> [How can I help?](#comment-puis-je-aider)
 
 
 ## Pourquoi cela ne fonctionne-t-il pas sous Windows XP/Vista/7?
