@@ -42,7 +42,7 @@ Questo documento è stato creato per descrivere le sequenze di processo per l'us
 
 ## Requisiti
 
-Questo strumento è compatibile con Windows 7, Windows 8, Windows 8.1 e Windows 10.
+Questo strumento è compatibile con Windows 8, Windows 8.1 e Windows 10.
 
 Quando viene eseguito lo strumento Reimposta Windows Update, viene rilevata la versione o il sistema operativo incorporato determinando il nome e la famiglia del sistema.
 

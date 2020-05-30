@@ -42,7 +42,7 @@ This document has been created to describe the process sequences for the correct
 
 ## Requirements
 
-This tool is compatible with Windows 7, Windows 8, Windows 8.1 and Windows 10.
+This tool is compatible with Windows 8, Windows 8.1 and Windows 10.
 
 When you run Reset Windows Update Tool is detected the version or build of the operative system determined the name and family of the operative system.
 
@@ -78,5 +78,4 @@ Fix Windows Update errors by using the DISM or System Update Readiness tool: [ht
 
 ## License
 
-Reset Windows Update Tool is licensed under the MS-PL License - see the [Microsoft Public
-License](https://opensource.org/licenses/MS-PL) for details.
+Reset Windows Update Tool is licensed under the MS-PL License - see the [Microsoft Public License](https://opensource.org/licenses/MS-PL) for details.

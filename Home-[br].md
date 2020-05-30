@@ -42,7 +42,7 @@ Este documento foi criado para descrever as seqüências do processo para o uso 
 
 ## Exigências
 
-Esta ferramenta é compatível com o Windows 7, Windows 8, Windows 8.1 e Windows 10.
+Esta ferramenta é compatível com o Windows 8, Windows 8.1 e Windows 10.
 
 Quando a ferramenta Redefinir o Windows Update é executada, a versão ou o sistema operacional interno é detectado determinando o nome e a família do sistema.
 
