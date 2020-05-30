@@ -5,8 +5,8 @@ Cet outil a été principalement conçu pour résoudre les problèmes liés aux 
 
 > ### Contenu
 > 
-> [Réinitialiser les composants de Windows Update](#reset-windows-update-components) <br />
-> [Le service Windows Update n'a pas pu être arrêté](#the-windows-update-service-could-not-be-stopped)
+> [Réinitialiser les composants de Windows Update](#réinitialiser-les-composants-de-windows-update) <br />
+> [Le service Windows Update n'a pas pu être arrêté](#le-service-windows-update-na-pas-pu-être-arrêté)
 
 
 ## Réinitialiser les composants de Windows Update
