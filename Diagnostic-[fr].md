@@ -16,12 +16,12 @@ Il est recommandé d'effectuer quelques tests pour simplifier l'incident et trou
 
 > ### Contenu
 > 
-> [Point de restauration](#restore-Point) <br />
-> [Suppression temporaire](#removing-temporary) <br />
-> [Réinitialiser Internet Explorer](#reset-internet-explorer) <br />
-> [Redémarrez votre PC](#restart-your-pc) <br />
-> [Réinitialisez les paramètres de Winsock](#reset-the-winsock-settings) <br />
-> [Résoudre automatiquement le problème](#automatically-fix-problem)
+> [Point de restauration](#point-de-restauration) <br />
+> [Suppression temporaire](#suppression-temporaire) <br />
+> [Réinitialiser Internet Explorer](#réinitialiser-internet-explorer) <br />
+> [Redémarrez votre PC](#redémarrez-votre-pc) <br />
+> [Réinitialisez les paramètres de Winsock](#réinitialisez-les-paramètres-de-winsock) <br />
+> [Résoudre automatiquement le problème](#résoudre-automatiquement-le-problème)
 
 
 ## Point de restauration
