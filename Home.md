@@ -31,9 +31,12 @@ The tool for Reset Windows Update Components works through command-line but need
 
 This document has been created to describe the process sequences for the correct use of Reset Windows Update Tool.
 
-> ### Contents
+> ### Contents <br /><br />
 >
-> [Requirements](#requirements) <br /> > [Glossary](#glossary) <br /> > [Reference](#reference) <br /> > [License](#license)
+> [Requirements](#requirements) <br />
+> [Glossary](#glossary) <br />
+> [Reference](#reference) <br />
+> [License](#license)
 
 ## Requirements
 
