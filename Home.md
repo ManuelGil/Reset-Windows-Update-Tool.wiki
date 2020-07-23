@@ -33,7 +33,7 @@ This document has been created to describe the process sequences for the correct
 
 > ### Contents
 >
-> [Requirements](#requirements) > [Glossary](#glossary) > [Reference](#reference) > [License](#license)
+> [Requirements](#requirements) <br /> > [Glossary](#glossary) <br /> > [Reference](#reference) <br /> > [License](#license)
 
 ## Requirements
 
