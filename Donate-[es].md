@@ -35,10 +35,11 @@ De la misma manera, las donaciones recibidas serán utilizadas para mantener el 
 ### Opciones de donación
 
 - [**patreon**](https://www.patreon.com/imgil)
-
 - [**ko-fi**](https://ko-fi.com/imgil)
-
+- [**cafecito.app**](https://cafecito.app/imgil)
 - [**paypal**](https://paypal.me/ManuelFGil)
 
-- [**cafecito.app**](https://cafecito.app/imgil)
+### Gracias
+
+Cualquier donación es muy apreciada
 
