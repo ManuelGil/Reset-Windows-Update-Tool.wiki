@@ -41,5 +41,5 @@ De la misma manera, las donaciones recibidas serán utilizadas para mantener el 
 
 ### Gracias
 
-Cualquier donación es muy apreciada
+Cualquier donación es muy apreciada.
 
