@@ -23,6 +23,7 @@
   * [Diagnostic](https://github.com/ManuelGil/Reset-Windows-Update-Tool/wiki/Diagnostic-%5Bit%5D)
   * [Reset Components](https://github.com/ManuelGil/Reset-Windows-Update-Tool/wiki/Reset-Components-%5Bit%5D)
   * [Troubleshooting](https://github.com/ManuelGil/Reset-Windows-Update-Tool/wiki/Troubleshooting-%5Bit%5D)
+  * [Donate](https://github.com/ManuelGil/Reset-Windows-Update-Tool/wiki/Donate-%5Bit%5D)
   * [FAQ](https://github.com/ManuelGil/Reset-Windows-Update-Tool/wiki/FAQ-%5Bit%5D)
 ### Português :brazil:
   * [Home](https://github.com/ManuelGil/Reset-Windows-Update-Tool/wiki/Home-%5Bbr%5D)
@@ -31,6 +32,7 @@
   * [Diagnostic](https://github.com/ManuelGil/Reset-Windows-Update-Tool/wiki/Diagnostic-%5Bbr%5D)
   * [Reset Components](https://github.com/ManuelGil/Reset-Windows-Update-Tool/wiki/Reset-Components-%5Bbr%5D)
   * [Troubleshooting](https://github.com/ManuelGil/Reset-Windows-Update-Tool/wiki/Troubleshooting-%5Bbr%5D)
+  * [Donate](https://github.com/ManuelGil/Reset-Windows-Update-Tool/wiki/Donate-%5Bbr%5D)
   * [FAQ](https://github.com/ManuelGil/Reset-Windows-Update-Tool/wiki/FAQ-%5Bbr%5D)
 ### Français :fr:
   * [Home](https://github.com/ManuelGil/Reset-Windows-Update-Tool/wiki/Home-%5Bfr%5D)
@@ -39,4 +41,5 @@
   * [Diagnostic](https://github.com/ManuelGil/Reset-Windows-Update-Tool/wiki/Diagnostic-%5Bfr%5D)
   * [Reset Components](https://github.com/ManuelGil/Reset-Windows-Update-Tool/wiki/Reset-Components-%5Bfr%5D)
   * [Troubleshooting](https://github.com/ManuelGil/Reset-Windows-Update-Tool/wiki/Troubleshooting-%5Bfr%5D)
+  * [Donate](https://github.com/ManuelGil/Reset-Windows-Update-Tool/wiki/Donate-%5Bfr%5D)
   * [FAQ](https://github.com/ManuelGil/Reset-Windows-Update-Tool/wiki/FAQ-%5Bfr%5D)
