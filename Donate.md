@@ -42,5 +42,5 @@ In the same way, the donations received will be used to keep the service on the 
 
 ### Thanks
 
-Any donation is greatly appreciated
+Any donation is greatly appreciated.
 
