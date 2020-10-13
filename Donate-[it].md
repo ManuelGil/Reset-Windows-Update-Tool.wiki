@@ -5,9 +5,9 @@ Oggi a 5 anni di distanza e con la fine del supporto per la galleria degli scrip
 
 > ### Contenuto
 >
-> [Un po 'di contesto](#Un po 'di contesto) <br />
-> [C'è ancora la realtà da affrontare](#C'è ancora la realtà da affrontare) <br />
-> [Opzioni di donazione](#Opzioni di donazione)
+> [Un po 'di contesto](#un-po-di-contesto) <br />
+> [C'è ancora la realtà da affrontare](#cè-ancora-la-realtà-da-affrontare) <br />
+> [Opzioni di donazione](#opzioni-di-donazione)
 
 
 ### Un po 'di contesto
