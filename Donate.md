@@ -35,10 +35,12 @@ In the same way, the donations received will be used to keep the service on the 
 ### Donation options
 
 - [**patreon**](https://www.patreon.com/imgil)
-
 - [**ko-fi**](https://ko-fi.com/imgil)
-
+- [**cafecito.app**](https://cafecito.app/imgil)
 - [**paypal**](https://paypal.me/ManuelFGil)
 
-- [**cafecito.app**](https://cafecito.app/imgil)
+
+### Thanks
+
+Any donation is greatly appreciated
 
