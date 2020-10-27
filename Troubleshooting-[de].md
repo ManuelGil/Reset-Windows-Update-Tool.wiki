@@ -5,11 +5,11 @@ Dieser Prozess erfordert jedoch einige Schritte, um Probleme bei der Suche nach 
 
 > ### Inhalt
 >
-> [Ändern  ungültige Werte in der Registrierung](#change-invalid-values-in-the-registry) <br />
-> [Scannen  alle geschützten Systemdateien](#scan-all-protected-system-files) <br />
+> [Ändern  ungültige Werte in der Registrierung](#Ändern-ungültige-werte-in-der-registrierung) <br />
+> [Scannen  alle geschützten Systemdateien](#scannen-alle-geschützten-systemdateien) <br />
 > [DISM für Windows 8, Windows 8.1 und Windows 10](#dism-for-windows-8-windows-81-and-windows-10) <br />
-> [Installiere Updates](#installing-updates) <br />
-> [Online-Lösungen](#online-solutions)
+> [Installiere Updates](#installation-aktualisieren) <br />
+> [Online-Lösungen](#online-lösungen)
 
 
 ## Ändern ungültige Werte in der Registrierung
