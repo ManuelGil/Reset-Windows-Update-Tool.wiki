@@ -7,7 +7,7 @@ Dieser Prozess erfordert jedoch einige Schritte, um Probleme bei der Suche nach 
 >
 > [Ändern ungültige Werte in der Registrierung](#Ändern-ungültige-werte-in-der-registrierung) <br />
 > [Scannen alle geschützten Systemdateien](#scannen-alle-geschützten-systemdateien) <br />
-> [DISM für Windows 8, Windows 8.1 und Windows 10](#dism-for-windows-8-windows-81-and-windows-10) <br />
+> [DISM für Windows 8, Windows 8.1 und Windows 10](#dism-für-windows-8-windows-81-und-windows-10) <br />
 > [Installiere Updates](#installation-aktualisieren) <br />
 > [Online-Lösungen](#online-lösungen)
 
