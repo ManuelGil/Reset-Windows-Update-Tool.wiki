@@ -16,12 +16,12 @@ Es wird empfohlen, einige Tests durchzuführen, um den Vorfall zu vereinfachen u
 
 > ### Inhalt
 >
-> [Wiederherstellungspunkt](#restore-Point) <br />
-> [Temporär löschen](#removing-temporary) <br />
-> [zurücksetzen den Internet Explorer](#reset-internet-explorer) <br />
-> [Neustarten des PC](#restart-your-pc) <br />
-> [Zurücksetzen der Winsock-Einstellungen](#reset-the-winsock-settings) <br />
-> [Problem automatisch beheben](#automatically-fix-problem)
+> [Wiederherstellungspunkt](#wiederherstellungspunkt) <br />
+> [Temporär löschen](#temporär-löschen) <br />
+> [zurücksetzen den Internet Explorer](#zurücksetzen-den-internet-explorer) <br />
+> [Neustarten des PC](#neustarten-des-pc) <br />
+> [Zurücksetzen der Winsock-Einstellungen](#zurücksetzen-der-winsock-einstellungen) <br />
+> [Problem automatisch beheben](#problem-automatisch-beheben)
 
 
 ## Wiederherstellungspunkt
