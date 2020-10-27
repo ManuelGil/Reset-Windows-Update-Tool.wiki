@@ -5,8 +5,8 @@ Geben Sie die Anzahl der Funktionen ein und drücken Sie die Eingabetaste, um di
 
 > ### Inhalt
 >
-> [Als Administrator ausführen](#run-as-administrator) <br />
-> [Befehlszeile](#command-line)
+> [Als Administrator ausführen](#als-administrator-ausführen) <br />
+> [Befehlszeile](#befehlszeile)
 
 
 ## Als Administrator ausführen
