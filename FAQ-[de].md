@@ -3,9 +3,9 @@ Häufig gestellte Fragen zum Zurücksetzen des Windows Update-Tools.
 
 > ### Inhalt
 >
-> [Warum funktioniert es nicht auf Windows XP/Vista/7?](#why-it-does-not-work-in-windows-xpvista7) <br />
-> [Kann ich es unter Windows Server verwenden?](#can-i-use-it-on-windows-server) <br />
-> [Wie kann ich helfen?](#how-can-i-help)
+> [Warum funktioniert es nicht auf Windows XP/Vista/7?](#warum-funktioniert-es-nicht-auf-windows-xpvista7) <br />
+> [Kann ich es unter Windows Server verwenden?](#kann-ich-es-unter-windows-server-verwenden) <br />
+> [Wie kann ich helfen?](#wie-kann-ich-helfen)
 
 
 ## Warum funktioniert es nicht auf Windows XP/Vista/7?
