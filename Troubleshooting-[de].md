@@ -5,8 +5,8 @@ Dieser Prozess erfordert jedoch einige Schritte, um Probleme bei der Suche nach 
 
 > ### Inhalt
 >
-> [Ändern  ungültige Werte in der Registrierung](#Ändern-ungültige-werte-in-der-registrierung) <br />
-> [Scannen  alle geschützten Systemdateien](#scannen-alle-geschützten-systemdateien) <br />
+> [Ändern ungültige Werte in der Registrierung](#Ändern-ungültige-werte-in-der-registrierung) <br />
+> [Scannen alle geschützten Systemdateien](#scannen-alle-geschützten-systemdateien) <br />
 > [DISM für Windows 8, Windows 8.1 und Windows 10](#dism-for-windows-8-windows-81-and-windows-10) <br />
 > [Installiere Updates](#installation-aktualisieren) <br />
 > [Online-Lösungen](#online-lösungen)
@@ -30,7 +30,7 @@ Eine weitere Option zur Behebung von Problemen ist "Alle geschützten Systemdate
 Denken Sie daran, Ihren PC neu zu starten, um die Änderungen zu speichern.
 
 
-## DISM for Windows 8, Windows 8.1 and Windows 10
+## DISM für Windows 8, Windows 8.1 und Windows 10
 
 Das Deployment Image Servicing and Management (DISM.exe) ist ein Befehlszeilentool, mit dem Windows-Beschädigungsfehler behoben werden können.
 
