@@ -1,6 +1,6 @@
 <div align="center">
 	<a href="https://wureset.com/">
-		<img src="https://github.com/ManuelGil/Reset-Windows-Update-Tool/blob/master/docs/images/wureset_5y.png?raw=true" alt="Logo" height="300" width="300">
+		<img src="https://github.com/ManuelGil/Reset-Windows-Update-Tool/blob/master/docs/images/wureset.png?raw=true" alt="Logo" height="300" width="300">
 	</a>
 </div>
 <br />
@@ -33,7 +33,10 @@ Dieses Dokument wurde erstellt, um die Prozesssequenzen für die korrekte Verwen
 
 > ### Inhalt
 >
-> [Anforderung](#requirements) <br /> > [Glossar](#glossary) <br /> > [Referenz](#reference) <br /> > [Lizenz](#license)
+> [Anforderung](#anforderung) <br />
+> [Glossar](#glossar) <br />
+> [Referenz](#referenz) <br />
+> [Lizenz](#lizenz)
 
 ## Anforderung
 
