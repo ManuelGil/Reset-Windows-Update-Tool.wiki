@@ -5,9 +5,9 @@ Heute, 5 Jahre später und mit dem Ende der Unterstützung für die Skriptgaleri
 
 > ### Inhalt
 >
-> [Ein bisschen Kontext](#a-bit-of-context) <br />
-> [Es gibt immer noch Realität, mit der man sich auseinandersetzen muss](#there-is-still-reality-to-contend-with) <br />
-> [Spendenmöglichkeiten](#donation-options)
+> [Ein bisschen Kontext](#ein-bisschen-kontext) <br />
+> [Es gibt immer noch Realität, mit der man sich auseinandersetzen muss](#es-gibt-immer-noch-realität-mit-der-man-sich-auseinandersetzen-muss) <br />
+> [Spendenmöglichkeiten](#spendenmöglichkeiten)
 
 
 ### Ein bisschen Kontext
