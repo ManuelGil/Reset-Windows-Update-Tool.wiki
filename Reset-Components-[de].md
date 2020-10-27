@@ -5,8 +5,8 @@ Dieses Tool wurde hauptsächlich zur Lösung von Problemen im Zusammenhang mit W
 
 > ### Inhalt
 >
-> [Setzen Sie die Windows Update-Komponenten zurück](#reset-windows-update-components) <br />
-> [Der Windows Update-Dienst konnte nicht gestoppt werden](#the-windows-update-service-could-not-be-stopped)
+> [Setzen Sie die Windows Update-Komponenten zurück](#setzen-sie-die-windows-update-komponenten-zurück) <br />
+> [Der Windows Update-Dienst konnte nicht gestoppt werden](#der-windows-update-dienst-konnte-nicht-gestoppt-werden)
 
 
 ## Setzen Sie die Windows Update-Komponenten zurück
